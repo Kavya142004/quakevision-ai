@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+
+# Training files, made by backend/ml
+backend/ml/parts/
+backend/ml/*.csv
+backend/ml/*.np?
+backend/ml/*.keras
+backend/ml/*.joblib

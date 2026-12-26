@@ -1,0 +1,29 @@
+{
+  "name": "QuakeVision AI",
+  "short_name": "QuakeVision AI",
+  "description": "Earthquake Magnitude and Satellite Based Disaster Damage Intelligence using Deep Learning",
+  "id": "/app",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f0eff3",
+  "theme_color": "#221c38",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
